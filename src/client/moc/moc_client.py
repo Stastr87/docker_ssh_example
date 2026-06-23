@@ -3,7 +3,7 @@ import random
 
 def get_weather_simple(city):
     """
-    Простая версия с случайными данными (только для демонстрации)
+    Demo version of cli interface
     """
     # Генерация случайных погодных данных
     temp = round(random.uniform(-10, 35), 1)
